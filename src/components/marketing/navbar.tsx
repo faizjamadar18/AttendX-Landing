@@ -47,13 +47,13 @@ const Navbar = () => {
                     <Link href="/" className="flex items-center gap-0.5">
                         {/* <Image
                             src="/images/logo2.png"
-                            alt="AttendX"
+                            alt="Campusly"
                             width={42}
                             height={32}
                             className="h-12"
                         /> */}
                         <span className="text-lg lg:text-xl font-bold ">
-                            AttendX
+                            Campusly
                         </span>
                     </Link>
                 </motion.div>
@@ -78,7 +78,7 @@ const Navbar = () => {
 
                 <Container animation="fadeLeft" delay={0.1}>
                     <div className="flex items-center gap-x-4">
-                        <Link href="https://attendx.streamlit.app/" className="hidden lg:block">
+                        <Link href="https://campusly.streamlit.app/" className="hidden lg:block">
                             <Button size="sm" variant="outline">
                                 Get started
                             </Button>

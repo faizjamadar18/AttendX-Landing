@@ -26,7 +26,7 @@ const Blogs = () => {
                             Student's Workflow
                         </h2>
                         <p className="text-base lg:text-lg font-normal text-muted-foreground text-left lg:text-center mt-2 max-w-md">
-                            Experience the power of AttendX with our easy-to-use AI solution. Get started in minutes
+                            Experience the power of Campusly with our easy-to-use AI solution. Get started in minutes
                         </p>
                     </div>
                 </Container>

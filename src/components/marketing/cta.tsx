@@ -46,7 +46,7 @@ const CTA = () => {
                                 />
                             </div>
                             <div className="flex items-center gap-4 mt-6">
-                                <Link href="https://attendx.streamlit.app/">
+                                <Link href="https://campusly.streamlit.app/">
                                     <Button size="lg">
                                         Get started
                                     </Button>

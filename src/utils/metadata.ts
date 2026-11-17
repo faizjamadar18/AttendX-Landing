@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const generateMetadata = ({
-    title = `AttendX `,
+    title = `Campusly `,
     description = `For Smarter Classrooms`,
     image = "/thumbnail.png",
     icons = [

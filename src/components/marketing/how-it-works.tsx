@@ -14,7 +14,7 @@ const HowItWorks = () => {
                             {/* <br /> notebook solution today */}
                         </h2>
                         <p className="text-base lg:text-lg font-normal text-muted-foreground text-left lg:text-start mt-4 lg:mt-0 max-w-md">
-                            Experience the power of AttendX with our easy-to-use AI solution. Get started in minutes
+                            Experience the power of Campusly with our easy-to-use AI solution. Get started in minutes
                         </p>
                     </div>
                 </Container>

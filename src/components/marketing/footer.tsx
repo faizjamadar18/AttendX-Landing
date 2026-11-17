@@ -18,13 +18,13 @@ const Footer = () => {
                             <div className="flex items-center gap-0.5">
                                 <Image
                                     src="/images/logo2.png"
-                                    alt="AttendX"
+                                    alt="Campusly"
                                     width={42}
                                     height={32}
                                     className="h-12"
                                 />
                                 <span className="text-lg lg:text-xl font-bold">
-                                    AttendX
+                                    Campusly
                                 </span>
                             </div>
                             <p className="text-muted-foreground mt-4 text-sm">
@@ -96,7 +96,7 @@ const Footer = () => {
                 <Container animation="fadeUp" delay={1}>
                     <div className="mt-16 border-t border-border/80 pt-8 flex flex-col md:flex-row items-center justify-center mb-14">
                         <p className="text-sm text-muted-foreground">
-                            © {new Date().getFullYear()} AttendX. All rights reserved.
+                            © {new Date().getFullYear()} Campusly. All rights reserved.
                         </p>
                     </div>
                 </Container>

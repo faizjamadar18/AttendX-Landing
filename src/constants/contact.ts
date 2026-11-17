@@ -7,13 +7,13 @@ export const CONTACT_CARDS = [
         icon: PhoneIcon
     },
     {
-        title: "AttendX Address",
+        title: "Campusly Address",
         value: "Mumbai, India",
         icon: MapPinIcon
     },
     {
         title: "Email Address",
-        value: "support@AttendX.com",
+        value: "support@Campusly.com",
         icon: MailIcon
     }
 ] as const;

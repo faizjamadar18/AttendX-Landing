@@ -14,7 +14,7 @@ const Features = () => {
                             Innovative Features
                         </h2>
                         <p className="text-base lg:text-lg font-normal text-muted-foreground text-left lg:text-center max-w-md mt-2">
-                            Experience the power of AttendX with our easy-to-use AI solution. Get started in minutes
+                            Experience the power of Campusly with our easy-to-use AI solution. Get started in minutes
                         </p>
                     </div>
                 </Container>

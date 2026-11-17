@@ -33,13 +33,13 @@ export const INTEGRATIONS: Integration[] = [
     },
     {
         name: "Snapchat",
-        description: "Automate your workflows by connecting AttendX with thousands of apps through Snapchat.",
+        description: "Automate your workflows by connecting Campusly with thousands of apps through Snapchat.",
         icon: "/icons/snapchat.svg",
         category: "api"
     },
     {
         name: "Reddit",
-        description: "Share and engage with the Reddit community directly from your AttendX dashboard.",
+        description: "Share and engage with the Reddit community directly from your Campusly dashboard.",
         icon: "/icons/reddit.svg",
         category: "social"
     },
